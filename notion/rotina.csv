@@ -1,0 +1,8 @@
+Bloco,Objetivo,Etapa,Dia,Início,Duração (min),Tipo,Energia,Recorrente,Status
+Terça - estudo focado,Conseguir a primeira vaga como Analista de Dados,Estatística descritiva aplicada,Terça,20:00,90,Estudo focado,Média,Sim,Perdido
+Quinta - prática com projetos,Conseguir a primeira vaga como Analista de Dados,Estatística descritiva aplicada,Quinta,20:00,90,Prática,Média,Sim,Feito
+Sábado - bloco profundo,Conseguir a primeira vaga como Analista de Dados,Estatística descritiva aplicada,Sábado,09:00,90,Estudo focado,Alta,Sim,Feito
+Domingo - revisão da semana,Conseguir a primeira vaga como Analista de Dados,,Domingo,10:00,60,Revisão,Baixa,Sim,Planejado
+Quarta - leitura leve (opcional),Conseguir a primeira vaga como Analista de Dados,,Quarta,07:00,30,Prática,Baixa,Sim,Planejado
+Terça - bloco espelho (v2),Conseguir a primeira vaga como Analista de Dados,Estatística descritiva aplicada,Terça,20:00,45,Estudo focado,Baixa,Sim,Planejado
+Sábado - bloco profundo (v2),Conseguir a primeira vaga como Analista de Dados,Estatística descritiva aplicada,Sábado,11:00,60,Estudo focado,Alta,Sim,Planejado

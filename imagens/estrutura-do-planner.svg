@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="titulo">
+  <title id="titulo">Estrutura do Planner Bússola: cinco bases de dados relacionadas</title>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+    <style>
+      .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+      .titulo { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #0f172a; }
+      .sub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12.5px; fill: #64748b; }
+      .rotulo { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11.5px; fill: #64748b; }
+      .linha { stroke: #94a3b8; stroke-width: 1.6; fill: none; }
+      .tracejada { stroke: #94a3b8; stroke-width: 1.6; stroke-dasharray: 6 5; fill: none; }
+      .destaque { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; }
+      .htitulo { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .hsub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text class="htitulo" x="40" y="46">Planner Bússola</text>
+  <text class="hsub" x="40" y="68">Cinco bases. Uma relação central: o objetivo puxa plano, rotina, risco e revisão.</text>
+
+  <!-- Objetivos -->
+  <rect class="card destaque" x="330" y="100" width="260" height="86" rx="10"/>
+  <text class="titulo" x="350" y="132">Objetivos</text>
+  <text class="sub" x="350" y="152">resultado · prazo · critério</text>
+  <text class="sub" x="350" y="170">% concluído · dias restantes</text>
+
+  <!-- Plano de Ação -->
+  <rect class="card" x="330" y="238" width="260" height="86" rx="10"/>
+  <text class="titulo" x="350" y="270">Plano de Ação</text>
+  <text class="sub" x="350" y="290">entrega · critério de pronto</text>
+  <text class="sub" x="350" y="308">esforço · prioridade</text>
+
+  <!-- Rotina -->
+  <rect class="card" x="330" y="376" width="260" height="86" rx="10"/>
+  <text class="titulo" x="350" y="408">Rotina</text>
+  <text class="sub" x="350" y="428">bloco · dia · duração</text>
+  <text class="sub" x="350" y="446">tipo · energia · status</text>
+
+  <!-- Obstáculos -->
+  <rect class="card" x="676" y="238" width="244" height="86" rx="10"/>
+  <text class="titulo" x="696" y="270">Obstáculos</text>
+  <text class="sub" x="696" y="290">risco (prob. × impacto)</text>
+  <text class="sub" x="696" y="308">sinal de alerta · se/então</text>
+
+  <!-- Acompanhamento -->
+  <rect class="card" x="676" y="376" width="244" height="86" rx="10"/>
+  <text class="titulo" x="696" y="408">Acompanhamento</text>
+  <text class="sub" x="696" y="428">horas plan. × realizadas</text>
+  <text class="sub" x="696" y="446">adesão · decisão</text>
+
+  <!-- setas -->
+  <path class="linha" d="M460 186 L460 232" marker-end="url(#seta)"/>
+  <text class="rotulo" x="470" y="214">1:N · H2</text>
+
+  <path class="linha" d="M460 324 L460 370" marker-end="url(#seta)"/>
+  <text class="rotulo" x="470" y="352">1:N · H3</text>
+
+  <path class="linha" d="M590 141 L670 141 L670 260 L672 260" marker-end="url(#seta)"/>
+  <text class="rotulo" x="600" y="128">1:N · H4</text>
+
+  <path class="linha" d="M590 419 L670 419 L670 400 L672 400" marker-end="url(#seta)"/>
+
+  <path class="tracejada" d="M330 419 L226 419 L226 143 L326 143" marker-end="url(#seta)"/>
+  <text class="rotulo" x="150" y="286" transform="rotate(-90 150 286)">H5 · a revisão atualiza o objetivo</text>
+
+  <path class="tracejada" d="M798 324 L798 370" marker-end="url(#seta)"/>
+  <text class="rotulo" x="808" y="352">acionado em</text>
+
+  <text class="hsub" x="40" y="522">Linha cheia: o dado desce (objetivo → plano → rotina). Linha tracejada: o dado volta (revisão → objetivo, obstáculo → revisão).</text>
+</svg>
